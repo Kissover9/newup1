@@ -1,0 +1,25 @@
+# PostCraft SMM Proxy Environment Configuration
+# .env.example
+
+# Server Configuration
+PORT=3300
+NODE_ENV=development
+
+# Peakerr API Configuration
+PEAKERR_API_URL=https://peakerr.com/api/v2
+PEAKERR_API_KEY=your_peakerr_api_key_here
+
+# CORS Configuration
+ALLOWED_ORIGINS=https://your-frontend-domain.com,https://your-admin-panel.com
+
+# Security Configuration
+API_RATE_LIMIT=100
+REQUEST_TIMEOUT=30000
+
+# Logging Configuration
+LOG_LEVEL=info
+LOG_FORMAT=combined
+
+# Production Configuration (for deployment)
+# REDIS_URL=redis://localhost:6379  # Optional: for rate limiting
+# SENTRY_DSN=your_sentry_dsn_here   # Optional: for error tracking
